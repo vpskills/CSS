@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <style>
+        .card{
+            position: relative;
+        }
+        .card::before{
+            content: attr(heading);
+            position:absolute;
+            padding: .5em 2em;
+            background-color: rgba(255, 255, 255, 0.788);
+            border: 2px solid #474747;
+            color:#474747;
+            text-transform: uppercase;
+            font-weight: 600;
+            border-radius: 100px;
+            top: 0;
+            left: 50%;
+            translate: -50% -50%;
+        }
+
+        /* .card:nth-child(1)::before{
+            content: 'Popular';
+        } */
+
+
+    </style>
+</head>
+<body>
+    <div heading="Popular" class="card">
+        <img src="https://picsum.photos/250/150?random=3" alt="Random Image 1">
+        <h2>Sunny Escapes</h2>
+        <p>Discover hidden beaches and breathtaking sunsets in places you’ve never imagined.</p>
+    </div>
+
+    <div heading="Trending" class="card">
+        <img src="https://picsum.photos/250/150?random=3" alt="Random Image 2">
+        <h2>Mountain Trails</h2>
+        <p>Embark on adventurous hikes across lush green trails and snow-capped peaks.</p>
+    </div>
+
+    <div heading="Most buy" class="card">
+        <img src="https://picsum.photos/250/150?random=3" alt="Random Image 3">
+        <h2>Urban Lights</h2>
+        <p>Experience the vibrant nightlife, dazzling skylines, and culture of modern cities.</p>
+    </div>
+</body>
+</html>
